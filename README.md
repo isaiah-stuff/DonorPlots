@@ -57,7 +57,3 @@ pip install numpy pandas matplotlib seaborn scikit-learn xgboost lightgbm openpy
 - Numeric giving fields are log-transformed (`log1p`) before EDA to reduce skew.
 - Time-series CV expands the training window month by month, so early months may have very little training data.
 - Some models in the estimator dictionary (Linear Regression, Random Forest) are commented out and can be re-enabled for comparison.
-
-## License
-
-Add a license of your choice (e.g., MIT) if this project will be shared publicly.
